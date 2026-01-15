@@ -1,0 +1,7 @@
+{
+  "name": "GraceCenter CMS Liberia",
+  "description": "A comprehensive, production-ready Church Management System tailored for the Liberian context, featuring real-time financial tracking, QR attendance, and an AI Pastor's Assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
